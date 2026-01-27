@@ -1,1 +1,7 @@
-# AI-Phishing-Detector
+This system detects phishing messages while explicitly handling uncertainty and reducing false positives. It addresses the weakness of pure ML classifiers by combining statistical detection with deterministic rules and explainable outputs.
+I chose TF-IDF with logistic regression because it offers transparency and predictable behavior, making it suitable for explainability. Rule-based overrides handle cases where statistical models are unreliable, such as benign conversational messages.
+Confidence thresholds intentionally introduce a SUSPICIOUS category so ambiguous inputs aren’t forced into binary decisions. Keyword-level explanations expose why a message was flagged, making results inspectable by users.
+The tool runs locally as a CLI. After installing dependencies, executing the script trains the model on sample data and starts an interactive prompt. Users can enter messages and receive a classification (SAFE / SUSPICIOUS / PHISHING), a confidence score, and the top contributing keywords.
+Typing exit cleanly shuts down the tool.
+I prioritized interpretability and robustness over scale and raw detection performance. The training data is intentionally small and controlled, and the system is not optimized for production deployment or live email streams.
+The rule-based logic may miss sophisticated phishing attempts, but it reduces false positives and makes system behavior understandable — a deliberate design choice.
