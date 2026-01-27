@@ -4,4 +4,3 @@ Confidence thresholds intentionally introduce a SUSPICIOUS category so ambiguous
 The tool runs locally as a CLI. After installing dependencies, executing the script trains the model on sample data and starts an interactive prompt. Users can enter messages and receive a classification (SAFE / SUSPICIOUS / PHISHING), a confidence score, and the top contributing keywords.
 Typing exit cleanly shuts down the tool.
 I prioritized interpretability and robustness over scale and raw detection performance. The training data is intentionally small and controlled, and the system is not optimized for production deployment or live email streams.
-The rule-based logic may miss sophisticated phishing attempts, but it reduces false positives and makes system behavior understandable — a deliberate design choice.
